@@ -10,6 +10,8 @@ _.\venv\Scripts\activate_
 
 3. If you see (venv) on the left side of the command prompts, then you are now in the virtual environment. Download mlagents. If there are any errors, you may need to install CUDA and cuDNN
 
+_pip3 install torch -f https://download.pytorch.org/whl/torch_stable.html_
+_pip install mlagents-envs_
 _pip install mlagents_
 
 ***
