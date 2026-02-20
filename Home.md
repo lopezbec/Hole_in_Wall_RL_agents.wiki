@@ -12,6 +12,8 @@ _.\venv\Scripts\activate_
 
 _pip install mlagents_
 
+***
+
 # Running the Tests
 
 Make sure you are back to the directory where the venv folder was placed. Create a folder for the config file here.
@@ -19,11 +21,17 @@ Make sure you are back to the directory where the venv folder was placed. Create
 If using cuda:
 _mlagents-learn --torch-device cuda config_folder/config_file.yaml --run-id=test_name_
 
+***
+
 Else:
 _mlagents-learn config_folder/config_file.yaml --run-id=test_name_
 
+***
+
 Add --resume or --force to the commands to resume a test run or force the test run to restart.
+***
+
 
 To get the graphs, use this command. Again the directory should be the same directory that contains your created venv folder.
 
-_tensorboard --logdir results  _     
+_tensorboard --logdir results_     
