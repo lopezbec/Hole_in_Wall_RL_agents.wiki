@@ -25,22 +25,22 @@
 > > b. After successful installation of CUDA, download cuDNN. Download the compatible version, which you can reference [here](https://docs.nvidia.com/deeplearning/cudnn/backend/latest/reference/support-matrix.html). 
 > > For CUDA toolkit 12.1, cuDNN 9.19.0 works. Download cuDNN for the correct CUDA version and choose exe (local). Finish installation through the downloaded file.
 
-> > c.
+> > c. Follow the code given on the MLAgents site-- the one specifically for CUDA usage.
 <div align="center">
 <code>pip3 install torch~=2.2.1 --index-url https://download.pytorch.org/whl/cu121</code>
 </div>
 
-> > d.
+> > d. Install the MLAgent environment
 <div align="center">
 <code>pip install mlagents-envs</code>
 </div>
 
-> > e.
+> > e. Finally install the MLAgent package.
 <div align="center">
 <code>pip install mlagents</code>
 </div>
 
-
+> > f. If Unity Project does not contain MLAgent asset yet, make sure to download from the Unity Store. Otherwise skip this step.
 
 ***
 
